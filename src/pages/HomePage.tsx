@@ -20,7 +20,7 @@ export function HomePage() {
           <h1 className="title">SI 212 Fall 2026</h1>
           <p className="subtitle">Student Showcase</p>
           <p className="description">
-            Apps built by students in SI 212 at the University of Michigan School of Information,
+            Projects built by students in SI 212 at the University of Michigan School of Information,
             working with AI coding agents, some deployed to public hosts, some workflows that run on the
             students' own laptops.
           </p>
