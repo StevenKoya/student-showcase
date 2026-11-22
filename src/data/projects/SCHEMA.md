@@ -12,7 +12,7 @@ One file per student per assignment, named for your GitHub username in lowercase
 - **projectTitle**: your app's name
 - **description**: one or two sentences on what it does
 - **projectType**: a list, from `"Web App"`, `"Data Visualization"`, `"Simulation"`,
-  `"API/Backend"`, `"Mobile App"`, `"Other"`
+  `"API/Backend"`, `"Mobile App"`, `"Workflow"`, `"Other"`
 - **projectUrl**: the live app, starting `https://`
 
 ## Optional

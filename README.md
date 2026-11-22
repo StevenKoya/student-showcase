@@ -38,6 +38,11 @@ pulled in.
    ```
 
    `src/data/projects/SCHEMA.md` says what each field is. Only the first six are required.
+   `"Workflow"` is one of the project types, for work that runs on your own laptop instead of at
+   a public address.
+
+   If your final project extends your Problem Set 3 app, it replaces that card: delete
+   `<username>-ps3.json` in the same pull request that adds `<username>-project.json`.
 4. Put any images in `public/images/`, and refer to them in the JSON by **file name only**, as
    above.
 5. Check it locally: `npm install`, `npm run validate`, then `npm run dev` to see your card.

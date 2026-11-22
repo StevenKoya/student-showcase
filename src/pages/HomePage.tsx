@@ -21,7 +21,8 @@ export function HomePage() {
           <p className="subtitle">Student Showcase</p>
           <p className="description">
             Apps built by students in SI 212 at the University of Michigan School of Information,
-            working with AI coding agents, and deployed by the students to public hosts.
+            working with AI coding agents, some deployed to public hosts, some workflows that run on the
+            students' own laptops.
           </p>
           <button
             className="expand-details-btn"
